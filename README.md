@@ -7,7 +7,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
-![Data](https://img.shields.io/badge/data-Inside_Airbnb_Toronto-FF5A5F?logo=airbnb&logoColor=white)
+![Data](https://img.shields.io/badge/data-Inside_Airbnb_Toronto-FF5A5F?logo=airbnb&logoColor=white)n
 
 <img src="figures/fig3_suitable_by_share.png" alt="Suitable stays in the top 5: personalized vs price sort, by how common the traveller's needs are" width="780">
 
